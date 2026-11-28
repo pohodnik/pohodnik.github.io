@@ -1,2 +1,0 @@
-System.register(["./main-legacy.D5rk0a-l.js","./hikerSelectHelper-legacy.BU8FmEiU.js"],function(e,n){"use strict";var t,a,r,i;return{setters:[e=>{t=e.j,a=e.g,r=e.K},e=>{i=e.s}],execute:function(){e("H",({id_hiking:e,value:n,onChange:s,...l})=>t.jsx(a,{...l,value:n?[n.name,n.surname].join(" "):"",readOnly:l.readOnly||!!n,style:{backgroundImage:`url("${n&&n.photo[50]||r}")`,backgroundSize:"36px",paddingLeft:"46px",backgroundRepeat:"no-repeat",...l.style||{}},onClick:()=>i(e,{withMe:!0}).then(s)}))}}});
-//# sourceMappingURL=index-legacy.C_J6gL_j.js.map

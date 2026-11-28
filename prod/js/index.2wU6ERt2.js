@@ -1,0 +1,2 @@
+import{j as s,g as a,W as r}from"./main.EdFaO5vA.js";import{s as p}from"./hikerSelectHelper.BWFW95MS.js";const c=({id_hiking:t,value:e,onChange:o,...n})=>s.jsx(a,{...n,value:e?[e.name,e.surname].join(" "):"",readOnly:n.readOnly||!!e,style:{backgroundImage:'url("'.concat(e?e.photo[50]||r:r,'")'),backgroundSize:"36px",paddingLeft:"46px",backgroundRepeat:"no-repeat",...n.style||{}},onClick:()=>p(t,{withMe:!0}).then(o)});export{c as H};
+//# sourceMappingURL=index.2wU6ERt2.js.map
