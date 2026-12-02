@@ -1,2 +1,0 @@
-import{j as t,a8 as s}from"./main.EdFaO5vA.js";import{O as m}from"./ObstacleCategoryBadge.BGD5pvKK.js";import{O as r}from"./ObstacleIcon.cQ5G5dRS.js";const o=({obstacle:e})=>t.jsxs("div",{className:"d-flex align-items-center",children:[t.jsx(r,{type:e.type}),"  ",t.jsx("strong",{children:e.name})," ",t.jsx(m,{category:e.category})," ",s(e.altitude),e.comment.length>0&&t.jsx("em",{className:"d-block text-muted",children:t.jsx("small",{children:e.comment})})]});export{o as O};
-//# sourceMappingURL=ObstacleListItem.jSzgYg5t.js.map

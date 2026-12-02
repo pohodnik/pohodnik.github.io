@@ -1,0 +1,2 @@
+System.register(["./main-legacy.DiHnVD_G.js","./vendor-legacy.IbXnHL2v.js"],function(t,e){"use strict";var s,a,r,c;return{setters:[t=>{s=t.j,a=t.ac,r=t.V},t=>{c=t.R}],execute:function(){t("P",({src:t,alt:e,iconName:n,...i})=>{const[o,u]=c.useState(!t);return o?n?s.jsx(a,{name:n,style:{width:"auto",height:"auto",fill:"#adadad"},...i}):s.jsx("img",{src:r,alt:e,...i}):s.jsx("img",{src:t,alt:e,onError:()=>{u(!0)},...i})})}}});
+//# sourceMappingURL=index-legacy.CSbnhiuA.js.map

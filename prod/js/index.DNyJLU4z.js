@@ -1,0 +1,2 @@
+import{j as s,P as a,C as e,a as i}from"./main.uK8KbFkh.js";import{C as o}from"./ClubsList.ugfUjkoD.js";import{P as m}from"./index.DPEgyOl1.js";import{j as c,L as l}from"./vendor.B9jlTy4-.js";import"./index.CpVnG89-.js";const d=()=>{const[t]=c();return s.jsxs(a,{title:"Клубы",children:[s.jsx(m,{data:[{href:"/clubs",text:"Клубы",active:!0}]}),s.jsxs(e,{children:[s.jsx(i,{title:"Клубы",children:" "}),s.jsx(o,{...Object.fromEntries(t),listItemPatcher:r=>({as:l,to:"/clubs/".concat(r.id)})})]})]})};export{d as default};
+//# sourceMappingURL=index.DNyJLU4z.js.map
