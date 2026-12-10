@@ -1,2 +1,0 @@
-System.register(["./main-legacy.bOEy3pDM.js","./index-legacy.DgvFqJih.js"],function(e,s){"use strict";var i,n,t;return{setters:[e=>{i=e.i,n=e.j},e=>{t=e.P}],execute:function(){e("a",(e="Добавление продукта")=>new Promise((s,r)=>{i({onClose:r,title:e,children:e=>n.jsx(t,{onSave:i=>{s(i),e()}})})})),e("e",(e,s="Редактирование продукта")=>new Promise((r,o)=>{i({onClose:o,title:s,size:"sm",children:s=>n.jsx(t,{data:e,onSave:e=>{r(e),s()}})})}))}}});
-//# sourceMappingURL=productAddModalHelper-legacy.D9CF4dns.js.map

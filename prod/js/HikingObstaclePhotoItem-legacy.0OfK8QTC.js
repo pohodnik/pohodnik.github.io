@@ -1,0 +1,2 @@
+System.register(["./main-legacy.CRxsBVPS.js","./index-legacy.gYTiMYYt.js","./vendor-legacy.CCc1JgQq.js"],function(e,t){"use strict";var l,s,r;return{setters:[e=>{l=e.j,s=e.i},e=>{r=e.P},null],execute:function(){e("H",({photo:e,toolbar:t})=>l.jsx(r,{img:e.url_preview,subtitle:e.date.toLocaleString(),footer:t,onClick:()=>s({canClose:!0,children:l.jsx("img",{src:e.url})}),children:l.jsx("small",{children:l.jsx("small",{className:"text-muted",children:e.comment})})}))}}});
+//# sourceMappingURL=HikingObstaclePhotoItem-legacy.0OfK8QTC.js.map
