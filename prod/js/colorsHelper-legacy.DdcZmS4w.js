@@ -1,0 +1,2 @@
+System.register([],function(t,n){"use strict";return{execute:function(){t({a:function(t,n=70,F=50){return`hsl(${Math.round(137.508*t%360)}, ${n}%, ${F}%)`},g:function(t){const n=["#F44336","#E91E63","#9C27B0","#673AB7","#3F51B5","#2196F3","#2196F3","#00BCD4","#009688","#4CAF50","#8BC34A","#CDDC39","#FFEB3B","#FFC107","#FF9800","#FF5722","#795548","#9E9E9E"];return n[void 0===t?Math.round(Math.random()*n.length):t]}})}}});
+//# sourceMappingURL=colorsHelper-legacy.DdcZmS4w.js.map
