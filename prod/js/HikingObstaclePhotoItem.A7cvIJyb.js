@@ -1,2 +1,0 @@
-import{j as r,i as t}from"./main.fWksDz5E.js";import{P as i}from"./index.ZplmtYaR.js";import"./vendor.Bb3KBkLp.js";const o=({photo:e,toolbar:s})=>r.jsx(i,{img:e.url_preview,subtitle:e.date.toLocaleString(),footer:s,onClick:()=>t({canClose:!0,children:r.jsx("img",{src:e.url})}),children:r.jsx("small",{children:r.jsx("small",{className:"text-muted",children:e.comment})})});export{o as H};
-//# sourceMappingURL=HikingObstaclePhotoItem.A7cvIJyb.js.map
