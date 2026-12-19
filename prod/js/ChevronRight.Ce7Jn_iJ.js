@@ -1,0 +1,2 @@
+import{_ as l}from"./main.DZ8ZKMmT.js";import{b as t}from"./vendor.Bb3KBkLp.js";const a=e=>t.createElement("svg",l({xmlns:"http://www.w3.org/2000/svg",width:"1em",height:"1em",fill:"none",viewBox:"0 0 16 16"},e),t.createElement("path",{fill:e.color||"currentColor",fillRule:"evenodd",d:"M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708Z",clipRule:"evenodd"}));export{a as S};
+//# sourceMappingURL=ChevronRight.Ce7Jn_iJ.js.map
